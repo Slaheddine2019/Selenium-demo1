@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="1" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-11T19:01:48 CET" name="Suite" finished-at="2026-03-11T19:02:07 CET" duration-ms="18425">
+    <groups>
+    </groups>
+    <test started-at="2026-03-11T19:01:48 CET" name="Test" finished-at="2026-03-11T19:02:07 CET" duration-ms="18425">
+      <class name="tests.AutentificateTests">
+        <test-method is-config="true" signature="runBeforeSuite()[pri:0, instance:tests.AutentificateTests@510f3d34]" started-at="2026-03-11T19:01:48 CET" name="runBeforeSuite" finished-at="2026-03-11T19:01:48 CET" duration-ms="547" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runBeforeSuite -->
+        <test-method is-config="true" signature="setupTest(java.lang.String,java.lang.reflect.Method)[pri:0, instance:tests.AutentificateTests@510f3d34]" started-at="2026-03-11T19:01:49 CET" name="setupTest" finished-at="2026-03-11T19:02:01 CET" duration-ms="12202" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void tests.AutentificateTests.loginWithInValidCredentiels() throws java.io.IOException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="loginWithInValidCredentiels()[pri:1, instance:tests.AutentificateTests@510f3d34]" started-at="2026-03-11T19:02:01 CET" name="loginWithInValidCredentiels" finished-at="2026-03-11T19:02:02 CET" duration-ms="1167" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [https://www.saucedemo.com] but found [https://www.saucedemo.com/]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [https://www.saucedemo.com] but found [https://www.saucedemo.com/]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at tests.AutentificateTests.loginWithInValidCredentiels(AutentificateTests.java:52)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithInValidCredentiels -->
+        <test-method is-config="true" signature="cleanTest(java.lang.reflect.Method,org.testng.ITestResult)[pri:0, instance:tests.AutentificateTests@510f3d34]" started-at="2026-03-11T19:02:02 CET" name="cleanTest" finished-at="2026-03-11T19:02:03 CET" duration-ms="577" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.AutentificateTests.loginWithInValidCredentiels() throws java.io.IOException]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[[TestResult name=loginWithInValidCredentiels status=FAILURE method=AutentificateTests.loginWithInValidCredentiels()[pri:1, instance:tests.AutentificateTests@510f3d34] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanTest -->
+        <test-method is-config="true" signature="setupTest(java.lang.String,java.lang.reflect.Method)[pri:0, instance:tests.AutentificateTests@510f3d34]" started-at="2026-03-11T19:02:03 CET" name="setupTest" finished-at="2026-03-11T19:02:06 CET" duration-ms="3004" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void tests.AutentificateTests.loginWithValidCredentiels() throws java.io.IOException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupTest -->
+        <test-method signature="loginWithValidCredentiels()[pri:2, instance:tests.AutentificateTests@510f3d34]" started-at="2026-03-11T19:02:06 CET" name="loginWithValidCredentiels" finished-at="2026-03-11T19:02:06 CET" duration-ms="916" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithValidCredentiels -->
+        <test-method is-config="true" signature="cleanTest(java.lang.reflect.Method,org.testng.ITestResult)[pri:0, instance:tests.AutentificateTests@510f3d34]" started-at="2026-03-11T19:02:06 CET" name="cleanTest" finished-at="2026-03-11T19:02:07 CET" duration-ms="457" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.AutentificateTests.loginWithValidCredentiels() throws java.io.IOException]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[[TestResult name=loginWithValidCredentiels status=SUCCESS method=AutentificateTests.loginWithValidCredentiels()[pri:2, instance:tests.AutentificateTests@510f3d34] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cleanTest -->
+        <test-method is-config="true" signature="runAfterSuite()[pri:0, instance:tests.AutentificateTests@510f3d34]" started-at="2026-03-11T19:02:07 CET" name="runAfterSuite" finished-at="2026-03-11T19:02:08 CET" duration-ms="1011" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runAfterSuite -->
+      </class> <!-- tests.AutentificateTests -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
